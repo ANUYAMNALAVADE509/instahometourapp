@@ -166,7 +166,7 @@ Insta-Home-Tour/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/<your-username>/Insta-Home-Tour.git
+git clone https://github.com/ANUYAMNALAVADE509/Insta-Home-Tour.git
 ```
 
 ## Open Project
